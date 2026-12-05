@@ -1,0 +1,28 @@
+help
+list
+index hash genre
+find genre Comedy
+find genre Drama
+bench genre Comedy
+index avl rating
+min rating
+max rating
+range rating 7 9
+sort rating desc
+top rating 5 high
+top rating 5 low
+where genre Comedy and director "Steven Spielberg"
+stats rating where genre Comedy
+index avl year
+tree rating
+range year 1990 2000
+sort year asc
+add 9001|Example Movie|Drama|Sample Director|2024|7.5|1000000|2500000
+find title "Example Movie"
+update 9001 rating 8.2
+find rating 8.2
+delete 9001
+drop genre
+find genre Comedy
+nonsense command
+save
